@@ -1,0 +1,2513 @@
+
+============================================================================
+Class - 1
+==========
+
+    -> Python Course
+ 
+        -> Full Stack Development 
+
+            -> HTML / CSS / JS / SQL / Django 
+
+            -> Build Web Applications 
+
+        -> Data Analytics / Science / Engineering / AI 
+
+            -> Numpy / Pandas / PyTorch etc 
+
+            -> Build Visualizations & Reporting / Build LLM / Data Pipelines (ETL) / AI Agents 
+
+        -> Cloud Computing / DevOps / Automation Testing 
+
+            -> Build Automation Scripts 
+
+
+    -> Course Name: We Learn Core Python For Next 1 Month, 
+    which is common for all above mentioned courses 
+
+        -> GOAL: Strong Python Foundation 
+
+
+============================================================================
+Class - 2
+==========
+
+    -> Python 
+
+        -> Python is a high-level, general-purpose programming language. 
+        It emphasizes code readability, simplicity, and ease-of-writing 
+        with the use of significant indentation, "plain English" naming, 
+        an extensive ("batteries-included") standard library, and garbage collection.
+
+
+        -> Python is a high-level programming language
+
+            -> High Level Language 
+
+                -> High Level Language Means "Human Understandable" Language (English)
+
+                -> Python Code Looks Like Plain English 
+
+                    num1 = 1.5
+                    num2 = 2.5 
+                    sum = num1 + num2 
+
+            -> Low Level Language 
+
+                -> Low Level Language Means "Machine Understandable" Language (Binary Bits 0101001)
+
+                -> 01110000 01111001 01110100 01101000 01101111 01101110 = python
+
+        
+        -> Python is a general-purpose programming language
+
+            -> General Purpose Language
+
+                -> We Can Build "Multiple Types" Of Applications
+
+                    -> Desktop Applications ? -> Yes   
+
+                    -> Web Applications ? -> Yes 
+
+                    -> API's ? -> Yes 
+
+                    -> Automation Scripts ? -> Yes 
+
+
+            -> Domain Specific Language 
+
+                -> We Can Build "Specific Types" Of Applications
+
+                -> Structured Query Language(SQL) is a domain-specific language used to 
+                manage data, especially in a relational database management system(RDBMS). 
+
+                    -> Desktop Applications ? -> No   
+
+                    -> Web Applications ? -> No 
+
+                    -> API's ? -> No 
+
+                    -> Automation Scripts ? -> No  
+
+        -> Python emphasizes code readability, simplicity, and ease-of-writing 
+        with the use of significant indentation, "plain English" naming
+
+            -> Code Readability - Simplicity - Ease-of-writing
+
+                Java Code
+                ---------
+
+                    class Main {
+
+                        public static void main(String[] args) {
+                            
+                            int first = 10;
+                            int second = 20;
+
+                            // add two numbers
+                            int sum = first + second;
+                            System.out.println(first + " + " + second + " = "  + sum);
+                        }
+                    }
+
+                class
+                public
+                static
+                void
+                []
+                ;
+                etc 
+
+
+                Python Code
+                ------------
+
+                num1 = 1.5
+                num2 = 2.5 
+                sum = num1 + num2 
+                print(sum)
+
+
+            -> Indentation 
+
+                -> Indentation Refers To Code Structuring 
+
+                -> In Python We Use "Spaces" For Indentation
+
+                -> When To Use Space, When Not To Use and How Many Spaces To Use
+
+                -> Guido van Rossum began working on Python in the late 1980s 
+                as a successor to the ABC programming language. 
+
+                -> ABC Language: https://cdn-blog.adafruit.com/uploads/2020/01/adafruit_2019_3368.jpg
+
+
+            -> Python is an extensive ("batteries-included") standard library, and garbage collection
+
+                -> Extensive ("batteries-included") standard library
+
+                    -> Python Installation(standard library) Has Already Provided 200+ Modules 
+
+
+            -> Python is Garbage Collected Language 
+
+                -> Garbage Collected Means Automatically Removing "Unused" Data 
+
+                    -> Python Automatically Cleans Up "Unused" Data From Memory(RAM)
+
+                        product = "iphone"
+                        price = 120000
+                        rating = 4.7
+
+                        print(product)
+                        print(rating)
+
+                    -> NOTE: Python Cleans Up price Memory as it's never used in program 
+
+
+        -> Programming Paradigms 
+
+            -> A programming paradigm is a relatively high-level way to 
+            conceptualize and structure the implementation of a computer program.   
+
+            -> Problem: How To Reach Institute ? 
+
+                -> Solution 1: I'll Come By Walk               
+
+                -> Solution 2: I'll Come By Bike  
+
+            -> We Have Two Popular Types 
+
+                -> Imperative Approach 
+
+                    -> Focus is on "HOW TO DO"
+
+                    -> Object Oriented Approach 
+
+                -> Declarative Approach 
+
+                    -> Focus is on "WHAT TO DO"
+
+                    -> Functional Oriented Approach 
+
+            -> NOTE: Python Uses Multi Programming Paradigm Approach i.e 
+            We Can Use Both Imperative Approach & Declarative Approach 
+
+                -> https://miro.medium.com/v2/resize:fit:1200/1*Jf5GJS1XtRsHWbZldcvOiQ.png
+
+
+============================================================================
+Class - 3
+==========
+
+    -> List Of Popular Applications Where Python is used 
+
+        -> https://en.wikipedia.org/wiki/Programming_languages_used_in_most_popular_websites
+
+        -> NOTE: Using Python We Implement Backend Code 
+
+    -> System Requirements For Course (Practical Labs)
+
+        -> Any i3 / i5 Processor 
+
+        -> 4 GB / 8 GB RAM 
+
+        -> 500 GB HDD 
+
+    -> Softwares 
+
+        -> Python Interpreter 
+
+            -> https://www.python.org/
+
+            -> Supports Windows / Linux / MacOS 
+
+        
+        -> IDE: Integrated Development Environments 
+
+            -> Tool For Writing Code 
+            (Syntax Highlight, Auto Code Completion, Install Plugins etc)
+
+            -> Visual Studio Code - VS Code 
+
+    -> Setup Python Environment 
+
+        -> Verify Python Installation 
+
+            -> Open Command Prompt(Windows) / Open Terminal (Linux/MacOS)
+
+                -> python --version 
+
+                    -> If it says Python Not Found, Install From 
+
+                        -> https://www.python.org/
+
+    
+    -> Where To Write Code 
+
+        -> Command Line Mode (Not Recommended)
+
+            -> We Write Code In Command Prompt 
+
+            -> Temporary, Once We Close The Session, all the code is reset
+
+            -> To Enter Command Line Mode 
+
+                -> Open Command Prompt and Type python 
+
+        -> Script Mode (Recommended)
+
+            -> We Write Code In Files Using IDE's i.e Visual Studio Code
+
+            -> Permanent, Stored On Disk 
+
+            -> Open Visual Studio Code
+
+    
+    -> How To Write Code ?? 
+
+        -> Python Is Programming Language 
+
+        -> NOTE: Any Language Has Rules 
+
+        -> Any Programming Language Also Has Rules i.e Syntax 
+
+            -> print(a times b) SyntaxError: invalid syntax
+
+        -> Comparing Programming Language With English Language 
+
+            -> i taking class now today at 7:00 AM (incorrect)
+
+            -> I'm taking class today at 7:00 AM (correct) 
+
+        -> I Learned English (Language)
+
+            -> English Has 26 Alphabets (abcd.....z)
+
+            -> Using these Alphabets, We Learn How To Forms Words, then lines,
+            then paragraphs then complex sentences with proper grammar rules 
+            over the time 
+
+        -> Learn Python (Programming Language)
+
+            -> Python Has 35 Keywords (Which are equivalent to Alphabets)
+
+            -> Using these Keywords, We Form Statements With Some Proper Syntax 
+            over the time 
+
+            -> List Of Python Keywords 
+
+                -> https://docs.python.org/3/reference/lexical_analysis.html#keywords
+
+                    False      await      else       import     pass
+                    None       break      except     in         raise
+                    True       class      finally    is         return
+                    and        continue   for        lambda     try
+                    as         def        from       nonlocal   while
+                    assert     del        global     not        with
+                    async      elif       if         or         yield
+
+                -> NOTE: All the above Keywords, hold special meaning 
+                to Python Interpreter
+                
+
+
+============================================================================              
+Class - 4
+==========
+
+    -> Python Syntax / Rules / Best Practices 
+
+        -> Any Python File We Write, it should have extension as .py 
+
+            -> app.py or demo.py 
+
+        -> Python Ignores Lines That Start With # 
+
+            -> # Means Comment 
+
+        -> In Python We Have Functions, which does some Task 
+
+            -> Any Function Has Name i.e function_name()
+
+            -> NOTE: We Have print() - Prints Values On Standard Output 
+
+        -> When Working With Numeric Values (1,5,1.5 etc)
+        we can directly use print()
+
+        -> When Working With Text Data, In Python We Call Them as Strings 
+
+            -> Rule / Syntax: Strings Should Be Enclosed in ' ' or " " 
+
+
+    
+    -> Identifiers 
+
+        -> An Identifier is a "Name" used to Uniquely Identify a piece of data in code
+
+            -> Variables 
+
+            -> Functions 
+
+            -> Classes 
+
+            -> Objects 
+
+            -> Methods
+
+            -> etc 
+
+        
+        -> Identifier Rules
+
+            -> Can Contain 
+
+                -> Alphabets (a-z A-Z)
+                -> Digits (0-9)
+                -> Special Symbols (Only _ (underscore) is allowed)
+
+            -> Must Start With 
+
+                -> An Alphabet or _ (underscore)
+
+            -> NOTE: Always Use Proper Way Of Naming Identifiers 
+
+            -> NOTE: Always Use UPPER CASE Naming for Static Data (Fixed Data)
+
+
+    
+    -> Variables         
+
+        -> Variable is a named storage location in computers memory
+        thats holds some value or data.
+
+        -> Syntax 
+
+            -> variable_name = value 
+
+                -> variable_name should follow Identifier Rules 
+
+                -> = is called Assignment Operator 
+            
+                -> value is the data you want to store 
+
+                    -> data = 10 (valid) 
+                    -> data = ten (invalid) 
+                    -> data = "ten" (valid) 
+                    -> @data = "10" (invalid)
+
+            
+            -> Variables Allows You To 
+
+                -> Assign Data (Store Data)
+
+                -> Retrieve Data (Get Data)
+
+                -> Manipulate Data (Change Data)
+
+
+        -> Combine Variables With Custom Statements 
+
+            -> Concatenation: Joining Strings Using + Operator 
+
+            -> NOTE: When Combining Strings With Other Data Types 
+            Like int, float, boolean etc use , Operator 
+
+
+
+============================================================================
+Class - 5
+==========
+
+    -> When Working With Variables, We Need To know about Data Types & Memory 
+
+        -> NOTE: To Know The Data Type Of Variable 
+
+            -> Use type() function 
+
+        -> NOTE: To Know The Memory Address Of Variable 
+
+            -> Use id() function 
+
+        -> Memory Model In Python 
+
+            -> If a value is already present in the memory,
+            python will not create a new memory block again. 
+
+        
+        -> Manipulate Data (Change Data)
+
+            -> Then We Need To Use "Operators"
+
+
+    
+    -> Operators
+
+        -> Operators are special "Symbols" and "keywords", 
+        which Performs Operations on Variables and their Values.
+
+        -> There are different types of operators, 
+        to deal with different types of data (Data Types)
+
+        -> Arithmetic Operators 
+
+            -> To Perform Mathematical Calculations 
+
+                -> + - * / % 
+
+                -> // - Floor Division (Same as division, but rounds off result)
+
+                -> ** - Exponentiation (Same as Calculating Powers)
+
+            -> Amazon Cart Functionality 
+
+                -> https://www.amazon.in/ 
+
+                -> Task Develop Calculation Of EMI 
+
+                    -> https://www.cardekho.com/tata/punch
+
+                    -> Refer Formula - https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUMorOq7Q6rIY-HPzQVBs44Zx0DSE-57H6C5pzo-ePb4uOiskBkU66hVQ&s=10
+
+                
+        
+        -> Compound Assignment Operators 
+
+            -> Assignment Operator i.e = 
+            Used for assigning a value to Variable 
+
+            -> Compound Assignment Operators Combines Arithmetic Operators With Assignment Operator
+
+            -> Used For Short Hand Code (Concise Code)
+
+                -> x = 10
+                -> x = x * 10 (long form)
+
+                -> x *= 10 (short form)
+
+                -> NOTE: x = x * 10 and x *= 10, both does same operation 
+
+            -> NOTE: In Other Programming Languages Like (Java), We Have 
+            Increment and Decrement Operators 
+
+                -> Increment Operator ++ 
+                
+                -> Decrement Operator -- 
+
+                -> NOTE: In Python We Don't Have Increment and Decrement Operators,
+                instead we use Compound Assignment Operators 
+
+                -> NOTE: We Use Them In Loops 
+
+        
+        -> Comparison Operators 
+
+            -> Comparison Operators are used for Comparing Values
+            and result will be in boolean type (True/False)
+
+            -> NOTE: We Use Them In Conditions / Conditional Statements 
+
+            -> ==, !=, >, <, >=, <= 
+
+
+============================================================================
+Class - 6
+==========
+
+    -> Operators Continued 
+
+        -> Logical Operators 
+
+            -> Logical Operators are used to Perform Logical Operations 
+
+            -> Used To Check Multiple Conditions and this leads to result in
+            boolean type (True/False)
+
+            -> NOTE: Logical Operators are keywords 
+
+                -> and: if both conditions are True, then only result is True, otherwise False 
+                -> or: if one of the conditions is True, then result is True, otherwise False 
+                -> not: negates the result, if true then false and vice versa 
+
+                            X       Y        X and Y    X or Y    not X    not Y
+                            T       T           T         T         F       F
+                            T       F           F         T         F       T
+                            F       T           F         T         T       F
+                            F       F           F         F         T       T 
+
+        
+        -> Membership Operators 
+
+            -> Used To Check If an Object is in Given Sequence, 
+            and this leads to result in boolean type (True/False) 
+
+            -> NOTE: Membership Operators are keywords 
+
+                -> in: return True, if given object is in sequence, Otherwise False
+
+                -> not in: return True, if given object is not in sequence
+
+        
+        -> Identity Operators 
+
+            -> Used To Check If Objects are Same,
+            and this leads to result in boolean type (True/False)  
+
+            -> NOTE: Identity Operators are keywords 
+
+                -> is: return True, if objects are same  
+                
+                -> is not: return True, if objects are not same 
+
+                -> NOTE: if id() of both objects is same, then is returns True
+
+                -> NOTE: is (Identity operator): Compares the identity (memory address) of two objects. 
+                It returns True only if both variables refer to the exact same object in memory. 
+
+
+        -> Bitwise Operators 
+
+            -> Used In Low Level Programming (01010101010)
+
+            -> & - if both bits are 1, then result is 1, Otherwise 0 
+
+            -> | - if one of the bits is 1, then result is 1, Otherwise 0 
+
+            -> etc 
+
+    
+    
+    -> Data Types
+
+        -> Data Types are "Categorization" that defines, what kind of data a Variable can Hold 
+
+        -> Numeric Types 
+
+            -> int: 1,2,3,0,-1,-2 etc
+            
+            -> float: 1.5,2.5,1.0,-1.5 etc 
+
+            -> complex: In Maths We have a + ib 
+
+                -> NOTE: In python we use same concept as a + bj 
+
+
+        -> Boolean Types 
+
+            -> bool: Represents True / False 
+
+        -> NoneType
+
+            -> NoneType: Represents Absence Of Value 
+
+        -> String Type 
+
+            -> str: Represents Sequence Of Characters, Enclosed in ' ' or " " 
+
+        
+        -> Simple Data Types 
+
+            -> Holds Single Value In Variable 
+
+        -> Complex Data Types 
+
+            -> Holds Multiple Values In Variable 
+
+    
+    -> Complex Data Types 
+
+        -> Lists: List is a complex data type i.e it holds multiple values
+        and is represented using []
+
+        -> Tuples: Tuple is a complex data type i.e it holds multiple values
+        and is represented using ()
+
+        -> Sets: Set is a complex data type i.e it holds multiple values
+        and is represented using {}
+
+        -> Dictionaries: Dictionary is a complex data type i.e it holds multiple 
+        "key values pairs" and is represented using {}
+
+    
+    -> NOTE: All the above data types are pre-defined in Python Standard Library 
+
+    -> NOTE: Based On Customer Requirements, We Need To Create Our Own Data Types Also 
+
+
+
+============================================================================
+Class - 7
+==========
+
+    -> NOTE: Based On Customer Requirements, We Need To Create Our Own Data Types Also 
+
+    -> Create Custom Data Types 
+
+        -> Syntax 
+
+            class CustomDataType:
+                Statements 
+    
+    -> Type Conversion & Type Casting 
+
+        -> Type Conversion / Implicit Conversion [Automatic]
+
+            -> Conversion of one data type to another data type, Automatically by python 
+
+            -> Type Conversion is SAFE i.e NO DATA LOSS 
+
+        
+        -> Type Casting / Explicit Conversion [Manual]
+
+            -> Conversion of one data type to another data type, Manually by Developer  
+
+            -> Type Casting is NOT SAFE i.e DATA LOSS 
+
+            -> Syntax 
+
+                -> We Use Casting Functions 
+
+                -> Use data type function_name before variable_name / value 
+
+                    -> data_type(variable_name)
+
+                    -> data_type(value)
+
+
+
+    -> Control Structures / Control Statements 
+
+        -> Control Structures Helps You Determine the "Flow Of Execution"
+        in Python Program, Allows You To 
+
+            -> Make Decisions 
+
+            -> Repeat Tasks 
+
+        -> Python Has Given Three Types Of Control Structures 
+
+            -> Conditional Structures (Decision Making Statements) 
+
+            -> Looping Structures (Iteration Statements) (Repetition)
+
+            -> Branching Structures (Jump Statements)
+
+        -> NOTE: To Work With Control Structures, We Need "Indentation" Knowledge 
+
+    
+    -> Indentation 
+
+        -> Indentation in Python is a  Mandatory Aspect of it's Syntax,
+        Used to define the "Structure" and "Hierarchy" in "Code Blocks"
+
+            -> Statement: Single Line Of Code 
+
+            -> Block: Multiple Line Of Code 
+
+        -> Unlike Other Programming Language that use Curly Braces {} or Keywords 
+        to define block of code, Python entirely relies in "Consistent" Indentation 
+
+            -> Using Space as Indentation 
+
+        -> NOTE: Understanding Indentation means 
+
+            -> When to use Space 
+            -> When Not to use Space 
+            -> How many spaces to use
+
+        -> NOTE: Python Allows for any "Consistent Number Of Spaces"  
+        the widely accepted and Recommended standard is 4 Spaces (tab)
+        
+            -> When to use Space 
+
+                -> When We Write Block Of Code 
+
+            -> When Not to use Space 
+
+                -> Single Line / Statement 
+
+            -> How many spaces to use
+
+                -> At least One, Recommended is Four Spaces 
+
+    
+
+    -> Conditional Structures (Decision Making Statements) 
+
+        -> Used To Run "Block Of Code", based on a condition result 
+
+            -> if 
+
+                -> runs a block of code, if the condition is True 
+
+                    -> Syntax
+
+                        if condition:
+                            block of code / Statements 
+
+
+
+============================================================================
+Class - 8
+==========
+
+    -> NOTE: input() Function, Reads The Input From User 
+    and Stores The Value As String 
+
+        -> https://help.signrequest.com/hc/article_attachments/115001764753/SignRequest-input-text-description.png
+
+    
+    -> if-else 
+
+        -> runs a block of code, if the condition is True 
+        runs another block of code, if the condition is False 
+
+            -> Syntax
+
+                    if condition:
+                        statements
+                    else:
+                        statements
+
+    
+    -> Interpolation 
+
+        -> Interpolation technique replaces, place holders with actual values dynamically
+
+        -> Using "f-strings" (Formatted String Literals)
+
+        -> We use f with print() and {} as place holders
+
+            https://printitnice.com/wp-content/uploads/2024/06/stkr22d023-01.webp
+
+    
+    -> Conditional Expression 
+
+        -> Conditional Expression provides a concise way(short hand code)
+        to write if else condition in one single line 
+
+        -> NOTE: It evaluates a condition and returns one of two values 
+        based on whether the condition is True or False.
+
+        -> Syntax 
+                
+            value_if_true if condition else value_if_false 
+
+
+    -> elif ladder 
+
+        -> elif is keyword that stands for else if 
+
+        -> It is used in conditional statements to check "multiple conditions" (more than two)
+        sequentially after an initial if statement
+
+            -> Syntax
+
+                if condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                elif condition:
+                    statements
+                else:
+                    statements
+
+    
+    -> match case 
+
+        -> The match/case statement (introduced in Python 3.10) is used for 
+        structural "pattern matching" 
+
+        -> In other languages we call it as switch-case
+
+        -> Syntax 
+
+            match expression:
+                case pattern_1:
+                    # code block 1    
+                case pattern_2:
+                    # code block 2
+                case pattern_3:
+                    # code block 3
+                .
+                .
+                .
+                case _:
+                    # default code block
+
+        -> NOTE: Use match case when
+
+            -> You are comparing one variable, Against fixed constant values
+
+                Like:
+                    Menu Options 
+                    Number Of Days In Weeks 
+                    Roles 
+                    Status Codes 
+
+                -> https://miro.medium.com/v2/0*emwCsVL6_veL1d0I
+
+
+        -> NOTE: Use elif when, you are checking conditions 
+
+            Like: 
+                Marks >= 90
+                Age >= 18
+                Salary >= 50000
+
+    
+    
+    -> Nested Conditionals 
+
+        -> Conditionals Inside Conditionals 
+
+        -> Nested conditions in Python involve placing an if or if/else statement 
+        inside another if, elif, or else block.
+
+        -> This allows the program to evaluate multiple criteria sequentially, 
+        where the inner condition is only checked if the outer condition is true. 
+
+    
+    -> NOTE: Work On conditionals_tasks.md file which you can access from GitHub Link 
+
+        -> https://github.com/ravi2krishna/py-2618/tree/main/05_control_stmts
+
+
+
+============================================================================
+Class - 9
+==========
+
+    -> Looping Structures (Iteration Statements) - Repetition
+
+        -> Loops in Python are used to "repeatedly" execute a block of code 
+        until a specific condition is met or for each item in a sequence.
+
+        -> Repeatedly execute a block of code until a specific condition is met
+
+            -> Every Month Last 3 Days Send SMS / Email to customer about EMI till Loan is Repaid  
+
+        -> Repeatedly execute a block of code for each item in a sequence
+
+            -> Products Catalog With 15k Products (Ecommerce Platform)
+
+        -> NOTE: When you want to do a task multiple times, use loops 
+
+        -> while loop 
+
+            -> while loops execute a block of code repeatedly 
+            as long as a specified condition remains True
+
+            -> Syntax 
+
+                while condition:
+                    block of code 
+
+            
+            -> NOTE: We use while loop, when we don't know number of
+            Iterations/Repetitions in advance
+
+
+        -> for loop 
+
+            -> for loop is used to "iterate over a sequence" 
+            (like a list, tuple, string, or range) 
+
+            -> NOTE: For loop executes a block of code once, for each item in the sequence. 
+
+            -> Syntax 
+
+                for variable_name in sequence:
+                    block of code 
+
+            -> NOTE: We use for loop, when we know number of
+            Iterations/Repetitions in advance
+
+        
+        -> range() function
+
+            -> The range() function in Python generates a sequence of numbers. 
+            It is commonly used for iterating a specific number of times in for loops.
+
+            range(start, stop, step)
+                -> start default is 0 (included) (inclusive)
+                -> stop at this value (excluded) (exclusive)
+                -> step is increment (default step is 1)
+
+    
+        -> Nested Loops 
+
+            -> Loops Inside Loops 
+            
+            -> A nested loop in Python is a "loop placed inside the body of another loop". 
+            This structure is used to handle multidimensional data (like grids or lists within lists), 
+            generate patterns, and perform actions that require "multiple layers of iteration".
+
+
+    -> Branching Structures (Jump Statements)
+
+        -> Used within loops, these statements also control the flow of execution
+
+            -> allowing you to exit a loop early (break) 
+            
+            -> skip the current iteration (continue)
+
+                -> break: Helps exit a loop early (break)  
+
+                -> continue: Helps Skip The Current Iteration
+
+                -> pass: Acts a place holder 
+
+    -> NOTE: Work On loops_tasks.md file which you can access from GitHub Link 
+
+        -> https://github.com/ravi2krishna/py-2618/tree/main/05_control_stmts
+
+
+        
+============================================================================
+Class - 10
+==========
+
+    -> Strings 
+
+        -> Strings are one of the "Most Widely Used Datatype" in any programming language.
+
+        -> Strings are preferred for taking "Inputs"
+
+            -> http://instagram.com/ (username and password inputs)
+
+            -> https://www.instagram.com/accounts/emailsignup/ (inputs)
+
+
+        -> NOTE: Most Of The Inputs We Process From Web Pages Of An Application are Strings 
+
+        -> In Python String is a "Sequence Of Characters" Used To Represent Data 
+
+        -> NOTE: Strings are Widely Used For Handling and Manipulating Textual Information
+
+
+        -> Syntax For Representing Strings 
+
+            -> Strings can be Enclosed in '' or " " or """ """ or ''' ''' 
+
+            -> Single Line Strings: Use '' or " "
+
+            -> Multi Line Strings: Use """ """ or ''' ''' 
+
+        
+        -> Rules When Defining Strings 
+
+            -> When you use single quote in a string, enclose them in double quotes 
+            -> When you use double quote in a string, enclose them in single quotes 
+            -> When you use both single quote and double quote in a string, 
+            enclose them in triple single / double quotes 
+
+    
+        -> Accessing Strings 
+
+            -> Indexing 
+
+                -> String indexing in Python allows access to 
+                "individual characters within a string" 
+                using their "position", known as the "index".
+
+                -> Python uses zero-based indexing, meaning the first character is at index 0, 
+                the second at index 1, and so on.
+
+                -> Syntax 
+
+                    print(string[index])
+
+                -> Positive Indexing
+
+                    Starts from the beginning of the string.
+                    The index of the first character is 0.
+
+
+                -> Negative Indexing
+
+                    Starts from the end of the string.
+                    The index of the last character is -1.
+                
+
+                0   1 2  3  4  5
+                p   y t  h  o  n
+                -6 -5 -4 -3 -2 -1  
+
+                -> NOTE: If Index Is Out Of Range, We Get IndexError   
+
+
+            -> Slicing 
+
+                -> String slicing in Python is a method for "extracting a portion" 
+                (substring) from a larger string.
+
+                -> It utilizes the slice operator [] with specific 
+                indices to define the desired segment.
+
+                -> Syntax 
+
+                    string[start:end:step]
+
+                        -> start default is 0 (included) (inclusive)
+                        -> stop at this value (excluded) (exclusive)
+                        -> step is increment (default step is 1)
+
+                
+            -> Earlier We Used range()
+                
+                range(start, stop, step)
+                -> start default is 0 (included) (inclusive)
+                -> stop at this value (excluded) (exclusive)
+                -> step is increment (default step is 1)
+
+            -> NOTE: In The Future When Working With Lists and Tuples 
+            Indexing and Slicing Rules are same.
+
+
+        -> String Concatenation 
+
+            -> Joining Strings Using "+" Operator 
+
+        -> Formatted String Literals (f-strings)
+
+           -> Using Interpolation {} with f  
+
+        -> String Repetition 
+
+            -> Repeat Strings Using * Operator 
+
+        -> String Immutability 
+
+            -> Immutability Means Cannot Be Changed Or Modified 
+
+            -> Strings are Immutable In Nature, Meaning Strings Cannot Be Modified 
+
+
+        -> String Methods 
+
+            -> String methods in Python are "built-in methods" that operate on 
+            string objects allowing for 
+
+                -> Manipulations 
+
+                -> Transformations 
+
+                -> Validations 
+
+            -> NOTE: It is important to note that strings in Python are immutable, 
+            meaning these methods do not modify the original string but 
+            instead return a new string with the applied changes.
+
+            -> https://docs.python.org/3/library/stdtypes.html#string-methods
+
+
+
+============================================================================
+Class - 11
+==========
+
+    -> Strings Methods In Real World Applications
+
+    -> NOTE: We have dir() function, which tells what kind of
+    Operations you can perform on an object 
+
+
+============================================================================
+Class - 12
+==========
+
+    -> Simple Data Types
+
+        -> Can Hold "One Value" Inside Variable
+
+            -> data = 10
+            -> data = 10.5
+            -> data = "hello"
+
+        -> NOTE: We Built Simple Applications Using Simple Data Types 
+
+    -> Complex Data Types
+
+        -> Can Hold "Multiple Values" Inside Variable
+
+            -> data = 10,20,30,40,50
+            -> data = 10.5,2.5,1.0,2.2 
+            -> data = "hello","hi","hey" 
+
+        -> https://www.datablist.com/learn_images/csv/google_sheet_csv.png
+
+        -> NOTE: We Want To Build Complex Applications, Then Use Complex Data Types
+
+
+    -> Python Provides Following Classes To Work With Complex Data Types 
+
+        -> List 
+
+        -> Tuple 
+
+        -> Dictionary 
+
+        -> Set 
+
+    
+    
+    -> List 
+ 
+        -> List is a data structure which allows you to "Store Multiple Values"
+        in a single variable, each value is separated with ,
+
+        -> Lists are represented using [] or using "list" class     
+
+        -> Accessing Data In Lists 
+
+            -> Like In Strings, We Have index Concept In Lists Too 
+
+            -> Index Starts From Zero 
+
+            -> Supports Both Positive and Negative Index 
+
+            -> Slicing Same As Strings 
+
+            -> Loops We Can Apply 
+
+            -> Operators We Can Apply 
+
+            -> Conditionals We Can Apply 
+
+            -> Duplicates Allowed 
+
+            -> Insertion Order Is Preserved 
+
+        
+        -> List Characteristics 
+
+            -> Mutable: Lists Are Mutable In Nature 
+
+            -> Order: Lists Order Is Preserved 
+
+            -> Duplicates: Lists Allow Duplicates 
+
+
+        -> NOTE: New Requirement, Store Multiple Employee PAN ID's 
+
+        -> After 3 Months    
+
+        -> NOTE: New Requirement, Store Multiple Employee PAN ID's  
+        and Make Sure ID's Cannot Be Changed  
+
+        -> After 3 Months    
+
+        -> NOTE: New Requirement, Store Multiple Employee PAN ID's  
+        and Make Sure ID's Cannot Be Changed and Allow Only 
+        Unique PAN ID's To Be Stored  
+
+============================================================================
+Class - 13
+==========
+
+    -> Tuples 
+
+        -> Tuple is a data structure which allows you to store multiple values
+        in a single variable, each value is separated with ,
+
+        -> Tuples are represented using () or using "tuple" class  
+
+    -> Accessing Data In Tuples 
+
+            -> Like In Strings, We Have index Concept In Tuples Too 
+
+            -> Index Starts From Zero 
+
+            -> Supports Both Positive and Negative Index 
+
+            -> Slicing Same As Strings 
+
+            -> Loops We Can Apply 
+
+            -> Operators We Can Apply 
+
+            -> Conditionals We Can Apply 
+
+            -> Duplicates Allowed 
+
+            -> Insertion Order Is Preserved  
+
+            -> NOTE: Tuples are Immutable In Nature (Cannot Be Changed)
+
+        -> Tuple Characteristics 
+
+            -> Immutable: Tuples Are Immutable In Nature 
+
+            -> Order: Tuples Order Is Preserved 
+
+            -> Duplicates: Tuples Allow Duplicates 
+
+
+            -> NOTE: New Requirement, Store Multiple Employee PAN ID's 
+
+            -> After 3 Months    
+
+            -> NOTE: New Requirement, Store Multiple Employee PAN ID's  
+            and Make Sure ID's Cannot Be Changed  
+
+
+        -> NOTE: Tuples are READ ONLY LISTS 
+
+
+    -> Dictionaries 
+
+        -> Dictionary is a data structure which allows you to store multiple "key values"
+        in a single variable, each value is separated with ,
+
+        -> Dictionaries are represented using {} or using "dict" class  
+
+        -> Dictionaries Store "key values" Pairs 
+
+            -> key:value 
+            
+            -> {key1:value1,key2:value2,key3:value3}
+
+            -> https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSib6nLERnnqTxvDUQa5l1ykY9tHPi8c9mWOQV2nwnRl0vXzj01vhWtr-o&s=10
+
+
+        -> Accessing Data In Dictionaries 
+
+            -> NOTE: Like In Strings, We Don't Have index Concept In Dictionaries
+
+                -> Dictionaries Doesn't Have Index 
+
+                -> NO SUPPORT FOR Both Positive and Negative Index 
+
+                -> NO SUPPORT FOR Slicing 
+
+            -> Loops We Can Apply 
+
+            -> Operators We Can Apply 
+
+            -> Conditionals We Can Apply 
+
+            -> Duplicates Allowed (*)
+
+                -> Values Can Be Duplicated 
+
+                -> Keys Should Be Unique 
+
+                    -> If We Add Duplicate Key, Latest Will Override Old Key 
+
+                    -> NOTE: Keys Must Be Immutable Objects Only, Whereas Values Can Be Any Object 
+
+                    -> NOTE: Mostly Keys Will Be Strings 
+
+            -> Insertion Order Is Preserved   
+
+            -> NOTE: Dictionaries Are Mutable In Nature (Can Be Changed)
+
+============================================================================
+Class - 14
+==========
+
+    -> Sets 
+
+        -> Set is a data structure which allows you to "Store Multiple Values"
+        in a single variable, each value is separated with ,
+
+        -> Sets are represented using {} or using "set" class 
+
+            -> {key1:value1,key2:value2,key3:value3} - Dictionary
+
+            -> {value1,value2,value3} - Set 
+
+        -> Accessing Data In Sets 
+
+            -> NOTE: Like In Strings, We Don't Have index Concept In Sets 
+
+                -> Sets Doesn't Have Index 
+
+                -> NO SUPPORT FOR Both Positive and Negative Index 
+
+                -> NO SUPPORT FOR Slicing 
+
+            -> Loops We Can Apply 
+
+            -> Operators We Can Apply 
+
+            -> Conditionals We Can Apply 
+
+            -> Duplicates Not Allowed (*)
+
+                -> If We Add Duplicates, They Will be Discarded
+
+            -> Insertion Order Is Not Preserved  
+
+            -> NOTE: Sets Are Mutable In Nature (Can Be Changed)
+
+        
+        -> NOTE: To Easily Remember About Sets (UUU)
+
+            -> U - Unique Data 
+
+            -> U - Unordered Data 
+
+            -> U - Unindexed Data  
+
+
+        -> NOTE: With sets we can do Mathematical set operations (class X - XI)
+
+            -> https://i0.wp.com/mathematicalmysteries.org/wp-content/uploads/2023/08/e-math-set-notation-venn-diagram.jpg?fit=800%2C539&ssl=1
+
+        
+        -> Set Characteristics 
+
+            -> Mutable: Sets Are Mutable In Nature 
+
+            -> Unordered: Sets Order Is Not Preserved 
+
+            -> Duplicates: Sets Doesn't Allow Duplicates 
+
+
+    
+    -> frozenset
+
+        -> frozenset is a data structure which allows you to "Store Multiple Values"
+        in a single variable, each value is separated with ,
+
+        -> frozenset are represented using "frozenset" class 
+
+            -> Accessing Data In frozenset 
+
+            -> NOTE: Like In Strings, We Don't Have index Concept In frozenset 
+
+                -> frozenset Doesn't Have Index 
+
+                -> NO SUPPORT FOR Both Positive and Negative Index 
+
+                -> NO SUPPORT FOR Slicing 
+
+            -> Loops We Can Apply 
+
+            -> Operators We Can Apply 
+
+            -> Conditionals We Can Apply 
+
+            -> Duplicates Not Allowed (*)
+
+                -> If We Add Duplicates, They Will be Discarded
+
+            -> Insertion Order Is Not Preserved  
+
+            -> NOTE: frozenset Are Immutable In Nature (Cannot Be Changed)
+
+        
+        -> NOTE: To Easily Remember About frozenset (UUU)
+
+            -> U - Unique Data 
+
+            -> U - Unordered Data 
+
+            -> U - Unindexed Data 
+
+
+        -> NOTE: With frozenset we can do Mathematical set operations (class X - XI)
+
+            -> https://i0.wp.com/mathematicalmysteries.org/wp-content/uploads/2023/08/e-math-set-notation-venn-diagram.jpg?fit=800%2C539&ssl=1
+
+        
+        -> Immutable Characteristics 
+
+            -> Immutable: frozenset Are Immutable In Nature 
+
+            -> Unordered: Sets Order Is Not Preserved 
+
+            -> Duplicates: Sets Doesn't Allow Duplicates 
+
+        -> NOTE: frozenset is READ ONLY SET 
+
+    
+
+    -> NOTE: When / How To Use Above Complex Data Structures In Applications ?? 
+
+        -> Lists            (When To Use)       Mutable
+
+        -> Tuples           (When To Use)       Immutable
+
+        -> Dictionaries     (When To Use)       Mutable in nature only for in values Ids will be unique
+
+        -> Sets             (When To Use)       Mutable but inside the frozenset are immutable
+
+
+============================================================================
+Class - 15
+==========
+
+    -> CRUD Applications 
+
+        -> CRUD stands for Create, Read, Update, and Delete, the four fundamental,
+        persistent operations for managing data within databases and software applications.
+
+        -> These operations allow users to add new data, view existing data, modify data, and 
+        remove data, forming the "backbone of most web applications" and user interfaces. 
+
+        -> We use CRUD for applications that require persistent storage, such as content management 
+        systems, e-commerce sites, and customer relationship management (CRM) tools. 
+        Examples include online forms, user profile pages, and dashboards for managing records.
+
+        -> https://drive.google.com/file/d/1Yabj4nFUx_1g6eAw3EsEsopEWxivTK2Z/view?usp=sharing
+
+        -> https://drive.google.com/file/d/1gpWYycwbeRWrmShF5Hc1V86KcIVYJCfE/view?usp=sharing
+
+
+============================================================================
+Class - 16
+==========
+
+    
+    -> NOTE: Build Ecommerce Product Inventory System 
+
+        -> Create Product 
+        -> Update Product Price, Product Quantity
+        -> Delete Product  
+        -> Read Product  
+        -> Ask User To Purchase Product, if product is available (i.e Product Quantity above 0)
+        let the user purchase it, then decrease Product Quantity by 1 
+        -> Get Report: List Of All Products 
+        -> Get Report: Total Products Value (3 products) 
+
+            -> p1 - price is 100 - available Quantity is 3 -> 300
+            -> p2 - price is 200 - available Quantity is 5 -> 1000
+            -> p3 - price is 100 - available Quantity is 5 -> 500
+
+            -> Total Products Value - 1800
+
+    
+    
+    -> Functional Programming 
+
+        -> In computer science, functional programming is a programming paradigm 
+        where programs are constructed by applying and composing "functions"
+
+    
+    -> Functions 
+
+        -> In Python, a function is a named, "reusable block of code" that performs 
+        a specific task, takes input (arguments), processes data, 
+        and can return an output.
+
+
+    -> Why Functions 
+
+        -> Functions can break down complex problems into smaller and
+        simpler manageable sub tasks for promoting code modularity. 
+
+        -> Once defined a function, it can be "called multiple times", so that 
+        we can achieve code reusability.
+
+        -> Functions are defined using "def" keyword, followed by function name,
+        parenthesis(which may contain parameters), and a colon:
+        the code within the function is indented 
+
+        -> Syntax 
+
+            def function_name():
+                block of code 
+
+            def function_name(parameters):
+                block of code 
+
+        -> NOTE: Calling Function Is Must 
+
+            function_name()
+
+            function_name(arguments)
+
+
+============================================================================
+Class - 17
+==========
+
+    -> Functions Continued 
+
+        -> Python functions can be defined to accept "parameters" 
+        which can act as placeholders for values that will be 
+        passed into function when called. 
+        
+            -> Values passed to the function we call them as "arguments"
+
+            -> We use parameters to make functions dynamic in nature
+
+
+    -> Based On Arguments Passed To Functions, We Got Five Types 
+
+        -> Positional Arguments
+
+        -> Keyword Arguments
+
+        -> Default Arguments
+
+        -> Arbitrary Positional Arguments
+
+        -> Arbitrary Keyword Arguments
+
+
+    -> Positional Arguments
+
+        -> In Python, positional arguments are values passed to a function during 
+        its call, where the assignment of these values to the function's parameters 
+        is determined solely by their "order" (position) in the argument list.
+
+        -> The first argument in the function call is assigned to the first parameter 
+        in the function definition, the second to the second, and so on.  
+
+        -> Order Matters: If the order is incorrect, the function will receive the wrong values 
+        for its intended parameters, potentially leading to errors or unexpected behavior.
+
+
+    -> Keyword Arguments
+
+        -> In Python, keyword arguments are a way to pass values to a function by explicitly 
+        "naming the parameters" they correspond to, rather than relying on their position 
+        in the argument list. 
+
+        -> This offers advantages, primarily in terms of code readability and flexibility.
+        
+
+    -> Default Arguments
+
+        -> In Python, default arguments allow you to define a function parameter 
+        with a "pre-assigned" value i.e default value 
+
+        -> If a caller does not provide an argument for that parameter during a function call, 
+        the default value is automatically used. 
+        If an argument is provided, it overrides the default.
+
+        -> Placement Requirement: Default arguments must always be placed after 
+        any non-default arguments in the function definition. 
+        Attempting to place a non-default argument after a 
+        default argument will result in a SyntaxError.
+
+    
+    -> Arbitrary Positional Arguments
+
+        -> Arbitrary Means Random or Unknown 
+
+        -> In Python, arbitrary keyword arguments allows a function 
+        to accept a unknown number of Positional arguments. 
+        This is achieved by placing an asterisk (*) 
+        before a parameter name in the function definition.
+
+        -> This parameters will then collect all the positional arguments 
+        passed to the function into a tuple. 
+
+
+
+============================================================================
+Class - 18
+==========
+
+    -> Functions Continued 
+
+
+    -> Arbitrary Keyword Arguments
+
+        -> Arbitrary means unknown or random 
+
+        -> In Python, arbitrary keyword arguments allow a function to accept 
+        a unknown number of Keyword arguments. 
+        This is achieved by placing an asterisk (**) before a parameter name 
+        in the function definition. 
+
+        -> This parameter will then collect all the Keyword arguments 
+        passed to the function into a Dictionary, 
+        where names will be keys and value is value 
+
+
+    
+    -> return 
+
+        -> In Python, the "return" keyword is used within a function 
+        to send a value back to the part of the code that called the function.
+
+            -> Task -> O/P -> I/P To Another Task (Fails)
+
+            -> Task -> return O/P -> I/P To Another Task (Succeed)
+
+        -> When working with "function composition" (function calling another function), 
+        return will be helpful
+
+        -> NOTE: When You Don't use return, by default a function returns None 
+
+        -> If you use return, Make sure it's the last part of statement to be executed 
+
+        -> Another Rule for return, if you have multiple return statements, 
+        first return will be considered 
+
+
+============================================================================
+Class - 19
+==========
+
+    -> Functions Continued 
+
+    -> Scopes In Functions 
+
+        -> Scope: Inside the function code blocks, where you can access data / variable depends on Scope
+
+            -> Local Scope 
+
+            -> Global Scope 
+
+        -> Local Scope 
+
+            -> A local variable declared "inside the function" 
+
+            -> It's lifetime exists only within the function
+
+            -> We cannot use them outside the function  
+
+            -> NOTE: Parameters we pass to the functions, are also local variables 
+
+        
+        -> Global Scope 
+
+            -> A global variable declared "outside the function" 
+
+            -> It's lifetime exists within the function, as well as outside the function 
+
+            -> As global variables can be accessed inside the functions, there can be
+            name conflicts, in this scenario the preference is given to local variables
+
+                -> NOTE: To Access Global Variable in above scenario, use globals()
+
+            -> If you want global variables to be changed inside the function, we cannot 
+            do that directly 
+
+                -> NOTE: To Change global variable inside the function, use global keyword 
+
+
+    
+    -> Types Of Functions 
+
+        -> Built In Functions 
+
+        -> User Defined Functions 
+
+        -> Lambda Functions 
+
+        -> Higher Order Functions 
+
+    
+    -> Built In Functions 
+
+        -> Pre Defined Functions, Provided as the part of Python Standard Library 
+
+        -> We Don't Need To Create Explicitly again using def keyword 
+
+        -> Just Call Them Using function_name 
+
+        -> Examples 
+
+            -> print(), id(), type(), dir(), input() etc 
+
+    
+    
+    -> User Defined Functions 
+
+        -> User Defined Functions are Created By Developers using def keyword
+
+        -> User Defined Functions are Created based on Custom Requirements 
+
+        -> Examples 
+
+            -> add(), emp_info(), math_ops(), profile() etc 
+
+
+    
+     -> Lambda Functions 
+
+        -> A Lambda Function in Python is a Small Anonymous Function(Nameless)
+        which is defined using "lambda" keyword 
+
+        -> Unlike Standard Functions(block of code), 
+        Lambda functions are restricted to single line expression 
+
+        -> Unlike Standard Functions, Lambda functions automatically returned(Implicit) 
+        without using a return statement
+
+        -> Lambda Functions are often used for "short, one-time operations" 
+        where a full function definition would be unnecessarily verbose.
+
+        -> Using lambda we can write "one liner functions" called "IILE" 
+        Immediately Invoked Lambda Expression
+
+        -> Syntax 
+
+            lambda arguments:expression 
+
+        -> NOTE: Generally Lambda Functions Will Be Attached With Higher Order Functions 
+
+
+    
+    -> Higher Order Functions 
+
+        -> NOTE: Higher Order Functions Performs Operations On Iterables 
+
+        -> Concise Code, Without Writing Lengthy / Verbose Code Using Loops & Conditionals 
+
+        -> NOTE: Used To Transform and Manipulate Collections(Data Structures) 
+        Without Writing Explicit Loops 
+
+        -> NOTE: Imperative vs Declarative (How To Do vs what To Do)
+
+
+        -> map() 
+
+            -> map() function applies a given function(preferably lambda function)
+            to each item in an Iterable and returns an Iterator Containing Results. 
+
+            -> NOTE: map() function provides a Concise Way To Perform 
+            "Data Transformations" Without Using Length Loops Code 
+
+            -> Syntax 
+
+                map(function,iterable)
+
+            -> NOTE: Just Like Using For Loops With Standard Functions 
+
+            -> NOTE: Used Widely In Data Transformations 
+
+
+        -> filter() 
+
+            -> filter() function applies a given function(preferably lambda function)
+            to each item in an Iterable and returns an Iterator Containing Results. 
+
+            -> NOTE: filter() function provides a Concise Way To Perform 
+            "Data Extractions" Without Using Length Loops With Conditionals. 
+
+            -> It is a powerful tool for "selectively extracting data" based on a "given condition"
+
+            -> Syntax 
+
+                filter(function,iterable)
+
+            -> NOTE: Just Like Using For Loops and Conditionals With Standard Functions 
+
+            -> NOTE: Used Widely In Data Extractions 
+
+        -> NOTE: Like ETL(Extract - Transform - Load) Operations 
+
+
+
+============================================================================
+Class - 20
+==========
+
+    -> Functions Continued 
+
+
+============================================================================
+Class - 21
+==========
+
+    -> Implement CRUD Applications Using Functional Paradigm (11_crud_app)
+
+        -> Additionally Implement "Search Students By Skill" 
+        Use Higher Order Function 
+
+
+        -> NOTE: Reusability In Terms Of "Code Blocks", We Use Functions 
+
+        -> NOTE: Reusability In Terms Of "Files", We Use Modules  
+
+        -> NOTE: Reusability In Terms Of "Folder", We Use Packages 
+
+        -> NOTE: Packages Contain Modules and Modules Contain Functions  
+
+    
+    -> Modules 
+
+        -> A Module Is "Simple Python File" Which Contains 
+
+            -> Variables
+            -> Functions 
+            -> Classes 
+            -> etc 
+
+        -> Syntax 
+
+            -> import module (this imports complete module i.e loads all the Functionalities in module)
+
+            -> from module import specific_functionality (import only what you need) # Recommended
+
+        
+        -> Types Of Modules 
+
+            -> Inbuilt Modules 
+
+                -> Provided as part of Standard Python Library 
+
+                -> math module provides access to common mathematical functions and constants
+
+                -> Python Inbuilt Modules - https://docs.python.org/3/py-modindex.html
+
+
+
+            -> User Defined Modules 
+
+                -> Created By Developers For Custom Requirements 
+
+                -> NOTE: Module Name Is Nothing But File Name 
+
+                -> Requirement: User/Customer Needs Arithmetic Operations and Profile Related Information
+
+
+            -> External Modules 
+
+                -> Provided By 3rd Part Vendors 
+
+                    -> https://pypi.org/
+
+                
+                -> The Python Package Index (PyPI) is a repository of software for the Python programming language.
+                Find, install and publish Python packages with the Python Package Index
+
+                -> pip is the standard package manager for Python used to 
+                install and manage software libraries and packages from the 
+                Python Package Index (PyPI). 
+
+                -> Syntax 
+
+                    -> pip install package 
+
+                -> Data Analyst 
+
+                    -> https://pypi.org/project/pandas/
+
+                    -> pip install pandas
+
+                -> Full Stack Developer
+
+                    -> https://pypi.org/project/requests/
+
+                    -> pip install requests
+
+                -> DevOps / Cloud Engineer 
+
+                    -> https://pypi.org/project/boto3/
+
+                    -> pip install boto3
+                
+                
+============================================================================
+Class - 22
+==========
+
+    -> External Modules 
+
+        -> https://medium.com/@noorfatimaafzalbutt/fetching-data-through-apis-with-python-a-comprehensive-guide-e3b335de0067
+
+        -> How to Fetch Data from an API
+            Fetching data from an API typically involves making an HTTP request to a specific endpoint and processing the response. Here's a step-by-step guide to fetching data from a RESTful API using Python.
+        
+        -> Step 1: Understand the API Documentation
+            Before you start coding, it's essential to understand the API you're working with. Most APIs provide documentation that explains the available endpoints, request parameters, authentication methods, and response formats. Take the time to read through the documentation to familiarize yourself with the API.
+        
+        -> requests 
+
+            -> The requests library is the standard, third-party HTTP client for Python. 
+            It allows you to send HTTP requests to interact with web pages, 
+            download assets, and consume REST APIs using clean, human-readable code.
+
+
+            -> NOTE: In Python, modules, packages, and libraries are hierarchical ways 
+            of organizing and reusing code. The fundamental difference lies in their scale: 
+            a module is a single file, a package is a directory of modules
+
+    
+    -> Packages 
+
+        -> A Folder With "Multiple Modules" (Multiple Python Files)
+
+        -> A Package contains special file named as __init__.py 
+
+        -> __init__.py can be empty, but generally we keep 
+        startup information or startup data configuration
+
+        -> In Order To Use Package, use the name of the folder 
+
+        -> Syntax  
+
+            from package_name import module 
+
+            from package_name.module_name import function_name 
+    
+
+
+    -> File Management With Python 
+
+        -> After executing 12_functions/app.py 
+        We can confirm the data is being stored "Temporarily" in Memory.    
+
+        -> All the Activities We Performed So far in this course, 
+        we are dealing with "Non-Persistent" Storage(RAM/MEMORY)
+
+            -> "Non-Persistent" Storage is "Temporary"
+
+        -> Now the Requirement is to work with "Persistent" Storage (HARD DISK)
+
+            -> "Persistent" Storage is "Permanent"
+
+            -> NOTE: HARD DISK Contains Files & Folders 
+
+        
+        
+        -> File Operations 
+
+            -> CRUD 
+
+                -> C - Create File 
+
+                -> R - Read From File 
+
+                -> U - Update To File 
+
+                -> D - Delete File 
+
+    
+    -> File Management / File Operations 
+
+        -> To Work With Any Type Of File, Python has provided 
+
+            -> open() function 
+
+                -> The built-in open() function in Python is used to open a file on your system 
+                and return a corresponding file object, serving as the foundation for 
+                all file input/output (I/O) operations.
+
+                -> File Opening Modes
+
+                    'r' - Read - Opens a file for reading - Raises FileNotFoundError if missing.
+                    'w' - Write - Creates a file or overwrites it if it already exists.
+                    'a' - Append - Appends data to the end of the file. Creates it if missing.
+                    'x' - Create - Creates a new file. Raises FileExistsError if it exists.
+                    'b' - Binary - Opens the file in binary mode (e.g., images, PDFs) instead of text.
+                    etc 
+
+            -> Syntax - 1 
+
+                file = open("file_path","mode") 
+
+                file = open("file.txt","r") 
+
+                -> NOTE: Here we need to "explicitly close" files 
+                after operations are performed
+
+            -> Syntax - 2 (Recommended)
+
+                with open("file_path","mode") as alias_name:
+                    statements 
+
+                with open("file.txt","r") as alias_name:
+                    statements 
+
+                -> NOTE: Here we don't need to "explicitly close" files 
+                after operations are performed, as it is implicitly closed (auto close)
+
+
+
+============================================================================
+Class - 23
+==========
+
+    -> NOTE: We Don't Work With Text Files i.e .txt files in Real World Scenarios 
+
+    -> NOTE: In Real World Applications, We Mostly Use CSV or JSON Files 
+
+    
+    -> Working With CSV Data/Files, for Data Oriented Applications 
+
+    -> Python Has Provided "csv" module to work with CSV Data/Files
+
+        -> https://www.datablist.com/learn_images/csv/google_sheet_csv.png
+
+        -> https://www.slashgear.com/img/gallery/csv-files-explained-what-they-are-and-how-to-open-them/what-are-csv-files-1699455969.jpg
+
+    -> The built-in Python csv module allows you to read and write 
+    tabular data in CSV format without installing external libraries.
+
+
+    -> For Fixed Data Sets, We Can Use "reader" Functionality From csv Module 
+
+        -> students.csv file 
+
+    -> For Changing Data Sets, We Can Use "DictReader" Functionality From csv Module 
+
+        -> sample.scv file (Structured Has Changed)
+
+
+    
+    -> Working With JSON Data/Files, for Full Stack Applications 
+
+    -> Python Has Provided "json" module to work with JSON Data/Files
+
+        -> JSON (JavaScript Object Notation) is a lightweight, human-readable, text-based format 
+        for storing and exchanging structured data, using key-value pairs and arrays, 
+        making it ideal for web applications, APIs and Configuration Files (Cloud & DevOps)
+
+            -> https://d33wubrfki0l68.cloudfront.net/0e4bef351d9e23cdb33adba9e491f73db3c9c50c/7dcfe/data.png
+
+            -> https://jsoneditoronline.org/images/news/smart_json_formatting.png
+
+        
+        -> Full Stack Development 
+
+            -> https://d274cmdd0goq94.cloudfront.net/wp-content/uploads/2022/01/3.jpeg
+
+            -> https://images.velog.io/images/kevinkim2586/post/20923cbf-a83e-4857-968f-0b6dffde9a8d/Screen%20Shot%202021-01-14%20at%202.27.47%20PM.png
+
+    
+                -> A Weather API (Application Programming Interface) is a digital bridge 
+                that allows software applications to request and receive live meteorological 
+                data programmatically. Instead of manually collecting satellite imagery or 
+                maintaining physical sensors, developers use a weather API to pull structured 
+                weather data directly into their websites, mobile apps, or enterprise software.
+
+                -> Weather APIs typically deliver data in developer-friendly formats like JSON or XML.
+
+                -> https://docs.tomorrow.io/reference/weather-forecast
+
+        
+        -> Python's built-in json module allows you to serialize (convert Python objects into JSON) and 
+        deserialize (parse JSON back into Python objects).
+
+        -> The main components of the json module are:
+
+            -> json.dump() - Serializes a Python object to a JSON-formatted file (writes to a file pointer).
+
+            -> json.load()	Deserializes a JSON-formatted file to a Python object (reads from a file pointer).
+
+            -> json.dumps()	Serializes a Python object to a JSON-formatted string ("dump string").
+
+            -> json.loads()	Deserializes a JSON-formatted string to a Python object ("load string").
+
+
+
+
+============================================================================
+Class - 24
+==========
+
+    -> Implement CURD Application With Persistent Storage 
+
+        -> NOTE: Later On Replace With Database Tables, rather than storing in JSON Files. 
+
+    
+    -> Exception Handling 
+
+        -> Exception: It's an "Error", which might occur during the program execution 
+
+        -> By default when python encounters an Error, 
+        it abruptly "STOPS" the program execution
+
+        -> NOTE: When End Users Looks At Errors Like Below, they don't know what to do 
+        TypeError: unsupported operand type(s) for /: 'int' and 'str'
+
+        -> To Change The Default behavior Of Exception Handling, 
+        and handle Exceptions Your Way, We Need Following 
+
+            -> try: used to keep the code, that will cause error 
+
+            -> except: used to keep the code, that should run when error occurs 
+
+                -> NOTE: Use multiple except blocks, when multiple errors are encountered   
+
+            -> else: used to keep the code that should run, if No Exception was raised in try block 
+
+            -> finally: used to keep the code that should run, whether an exception raised or not 
+
+                -> DB / Files -> closing connections will be in done in finally block 
+
+            -> raise: used to manually trigger exceptions
+
+
+
+        -> Earlier we worked with In built Exceptions provided as part of 
+        python standard library (ZeroDivisionError, IndexError, ValueError, TypeError etc)
+
+            -> https://docs.python.org/3/library/exceptions.html 
+
+
+        -> But sometimes you need your "own custom errors" that describes a situation 
+        Specific to your program 
+
+        -> You create a custom exception by "defining a class" that inherits 
+        from Python’s built-in "Exception" class. 
+        This concept is connected to inheritance.
+
+        -> NOTE: All user-defined exceptions should also be derived from Exception class.
+
+            -> Syntax
+
+                class MyCustomError(Exception):
+                    pass 
+
+
+
+============================================================================
+Class - 25
+==========
+
+    -> OOP - Object Oriented Programming 
+
+        -> OOP, or Object-Oriented Programming, is a programming model/paradigm 
+        that organizes code around "objects" 
+
+            -> Car is an object
+
+            -> Phone is an object
+
+            -> Person is an object 
+
+    -> Earlier (Functional Style) (task oriented)
+
+    -> Moving Forward 
+
+        -> Thinking in terms of real world entities (objects)
+
+                -> Object - Data (attributes/variables)
+
+                -> Object - Behavior (methods/functions)
+
+        
+        -> Writing Code That Follows Object Oriented Design Principals 
+
+                -> Focus is on objects and their relationships, not just functions(tasks)
+
+                -> We don't think about steps, we think about "who does what"
+
+
+    -> NOTE: Compare Functional Programming vs OOP 
+
+                            Functional Style                        Object Oriented Style 
+
+    -> Focus                Step by step functions                  Real World Objects 
+
+    -> Data & Function      Separate                                Combined inside a class 
+
+    -> Code Organization    One Big Script                          Multiple Reuseable Classes 
+
+    -> Reusability          Harder                                  Easy as for Inheritance
+
+    -> Maintenance          Complex as code grows                   More Cleaner 
+
+
+    -> Functional Style Code 
+
+        def attended_session(name):
+            print(f"{name} Attended Session") 
+
+        attended_session("Ravi") 
+
+    
+    -> Object Oriented Style Code 
+
+        class Student:
+
+            def __init__(self,name):
+                self.name = name 
+            
+            def attended_session(self):
+                print(f"{self.name} Attended Session")    
+
+            object = Student()
+            object.attended_session("Ravi")
+
+    
+    -> To Work With OOP, We need to know following concepts 
+
+        -> Classes 
+
+        -> Objects 
+
+        -> Methods 
+
+        -> Constructors
+
+        -> Instance Members 
+
+        -> Class Members 
+
+        -> Static Members 
+
+        -> OOP Principals 
+
+            -> Inheritance
+
+            -> Encapsulation
+
+            -> Abstraction
+
+            -> Polymorphism
+
+
+    
+    -> Object 
+
+        -> In Terms Of Real World, Everything is object 
+
+        -> Every Object Has Two Entities 
+
+            -> An Object "HAS" Something like Characteristics / Properties 
+
+                -> Car HAS brand 
+                -> Car HAS price 
+                -> Car HAS color 
+                -> Car HAS etc 
+
+                -> NOTE: In Technical they are Variables
+
+            -> An Object "DOES" Something like Behaviors / Actions 
+
+                -> Car DOES drive forward
+                -> Car DOES drive backward
+                -> Car DOES sound horn 
+                -> Car DOES etc 
+
+                -> NOTE: In Technical they are Methods 
+
+        
+        -> How To Create Objects ?
+
+           -> We Need Classes To Create Objects 
+
+    
+    -> Class
+
+        -> A class is a "Blueprint" for creating objects 
+
+        -> A class will define, what Characteristics & Behaviors, an object should posses 
+
+        -> NOTE: A Car class can define 
+
+            -> What can a car have 
+
+            -> What can a car do   
+
+        -> NOTE: Without Classes, Objects Cannot Exist
+
+    
+    -> Class: 
+        
+        -> https://s3.amazonaws.com/gc-p/screenshots/pics/68446cebb1c92aa555eca8fbff217689/large.jpg
+
+    -> Objects 
+
+        -> https://cdn.mos.cms.futurecdn.net/Drifb4WGUoCj2gVUo2BQnG-1540-80.jpg
+
+        -> https://carindia.in/wp-content/uploads/2020/06/new-BMW-M5-and-M5-Competition-web1.jpg
+
+
+    -> Methods 
+
+        -> A Method is block of code, which performs a task 
+        Associated With Objects
+
+        -> A Function is block of code, which performs a task 
+
+        -> NOTE: If we write a function inside a class it becomes Method
+
+    
+    -> Methods will be inside the class 
+
+        ->                      Functions                           Methods
+
+        How To Call             function_name(args)                 object.method_name(args)
+
+        Belongs To              independent                         object 
+
+        Defined Using           def function_name                   def method_name (but inside class)  
+
+    
+    -> Syntax 
+
+        class ClassName:
+            statements i.e Characteristics & Behaviors
+
+        
+        object = ClassName()
+        
+        
+        class ClassName:
+            def method_name():
+                statements
+
+        -> NOTE: In Python classes are automatically called, class call is not required 
+
+        -> NOTE: In Python Method Call is MUST 
+
+
+    -> When working with OOP Style, one of the confusions initially is 
+
+        -> TypeError: Student.student_studies() takes 0 positional arguments but 1 was given
+
+        -> Python automatically passes the instance (student_object) 
+        as the first argument to the method, which expects no arguments. 
+        Since student_studies() does not accept any parameters, Python raises a TypeError.
+
+        -> This way, when you call student_object.student_studies(), 
+        Python passes the instance as self, and the method works correctly.
+
+            def student_studies(self):
+                print("Student is studying Python")
+
+        -> self is nothing but object reference 
+
+        -> In Python Object-Oriented Programming (OOP), 
+        self represents the specific instance (object) 
+        of the class you are currently working with.
+
+        -> NOTE: For Other Languages Like Java self is this keyword
+
+        -> Instance methods must include self as their first parameter.
+
+        -> Omitting self causes a mismatch in the expected arguments, leading to the TypeError.
+
+        -> "self" is recommended, but you can pass anything as reference 
+
+    
+    -> Constructors 
+
+        -> In Python, the constructor is a "special method" used to 
+        initialize a newly created object's attributes (its initial state). 
+
+        -> This method is special, as it's automatically called 
+        when you create a new instance/object of a class. 
+        
+        -> The Special method used for this purpose is named __init__()
+
+        -> The __init__() method or constructor defines 
+        the actions that should run as soon as an object is created
+
+        -> NOTE: __init__() is defined within a class and always takes "self" as its
+        first parameter, which refers to Instance of object being created
+
+        -> __init__() can Additionally take other parameters to receive values 
+        for initializing objects attributes 
+
+        -> Syntax
+
+            class ClassName:
+                def __init__(self, parameter1, parameter2, ...):
+                    self.parameter1 = parameter1
+                    self.parameter2 = parameter2
+
+    
+
+    -> Instance Members (Associated With Objects)
+
+        -> Instance Variables  
+
+            -> Instance Variables belongs to an "object" i.e instance, not the class 
+
+            -> Instance Variables are defined in the __init__ method using "self" keyword 
+
+            -> Each Object you create has it's own copy of instance variable with different values 
+
+            -> Instance Variables are accessed via self.variable_name
+
+            -> Syntax
+
+                class Demo:
+                    def __init__(self,parameter):
+                        self.instance_var = value 
+
+        
+        -> Instance Methods 
+
+            -> Methods which are defined inside a class which 
+            operates on instance variables 
+
+            -> Instance Methods are "very commonly used" types of methods in OOP 
+
+            -> Instance Methods always take "self" as the first parameter 
+
+            -> Instance Methods can access instance variables and also class variables too 
+
+            -> Called using object_name.method()
+
+
+
+    -> Class Members (Associated With Class)
+
+        -> Class Variables 
+
+            -> Class Variables are "shared across all the instances of class" 
+            i.e "shared by all the objects" of the class 
+
+            -> Class Variables belong to class, rather than objects, 
+            ideal for storing data that is common/fixed for all objects 
+
+            -> Defined inside the class, but outside the methods 
+
+            -> Accessed using Classname.variable_name or object.variable_name 
+
+                -> Recommended is using Classname.variable_name
+
+            -> NOTE: Class Variables are "memory efficient" as 
+            only one copy is there unlike multiple copies like objects 
+
+            -> Syntax
+
+                class Demo:
+                    class_var = "i'm shared data"
+
+
+        -> Class Methods
+
+            -> Methods which are defined inside a class which 
+            operates on class variables 
+
+            -> Class Methods are not "very commonly used" types of methods in OOP 
+
+            -> Class Methods always take "cls" as the first parameter 
+
+            -> Class Methods are defined using @classmethod decorator 
+
+            -> Class Methods can access class variables, 
+
+                -> NOTE: Accessing instance data inside a class method gives error 
+
+            -> Called using ClassName.method()
+
+    
+
+    -> Static Members (Not Associated With Classes & Objects)
+
+        -> NOTE: In python we don't have Static Variables 
+
+            -> In other languages like java static variable is equivalent to Class Variable 
+
+            -> Static Variable In Other Languages == Class Variable In Python
+
+        -> Static Methods 
+
+            -> Static Methods are not bound to either class or object 
+
+            -> Static Methods does not depend on instance variable or class variable 
+
+            -> Not a commonly used method 
+
+            -> These Methods Don't take self or cls as first parameter 
+
+            -> NOTE: Behaves like a normal function, but inside a class  
+
+            -> Declared used @staticmethod decorator 
+
+            -> Used as utilities / helper functions 
+
+            -> Called Using ClassName
+

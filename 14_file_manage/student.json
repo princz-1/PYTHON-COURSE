@@ -1,0 +1,11 @@
+{
+    "id": "101",
+    "name": "Prince",
+    "emial": "Prince@gmail.com",
+    "courses": [
+        "Python",
+        "ai",
+        "cloud"
+    ],
+    "gpa": 9.5
+}
