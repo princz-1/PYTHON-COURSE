@@ -2511,3 +2511,203 @@ Class - 25
 
             -> Called Using ClassName
 
+
+
+============================================================================  
+Class - 26
+==========
+
+    -> Inheritance
+
+        -> Inheritance is a core OOP concept where a new class, 
+        called a subclass or child class, acquires the 
+        Properties(Variables) and Behaviors(Methods) from an 
+        existing class, called as Super Class or Parent Class.
+
+        -> NOTE: Main purpose of Inheritance is CODE Reusability.
+
+        -> Syntax 
+
+            class Parent:
+                pass 
+
+            class Child(Parent):
+                pass 
+
+    
+    -> Types Of Inheritance
+
+        -> Single Level Inheritance
+
+            -> One Parent -> One Child 
+
+        -> Multi Level Inheritance
+
+            -> GrandParent -> Parent -> Child 
+
+        -> Multiple Inheritance
+
+            -> One Child -> Multiple Parents 
+
+        -> Hierarchical Inheritance
+
+            -> One Parent -> Multiple Child 
+
+        -> Hybrid Inheritance
+
+            -> Combination Of Types Of Inheritance
+
+
+    
+    -> Encapsulation
+
+        -> Encapsulation is a core concept in object-oriented programming (OOP) that "binds"
+        Properties(Variables) and Behaviors(Methods) into a single unit called "Class".
+
+        -> NOTE: Binding Of Properties(Variables) and Behaviors(Methods) is done in Classes 
+
+            -> https://www.cincom.com/wp-content/uploads/2025/08/ENCAPSULATION-01.webp
+
+        
+        -> Encapsulation process also involves "restricting" direct access to an 
+        object's internal state, which is a principle known as "data hiding" 
+
+        -> Other Languages like Java or C++ "enforces" Strict Rules for Encapsulation,  
+        coming to python there is no Strict enforcing. 
+
+            -> Java/C++ = “You’re not allowed” 
+
+            -> Python = “You shouldn’t, but you can if you insist”
+
+
+        -> NOTE: Python intentionally does not enforce strict runtime access modifiers 
+        like Java or C++ do. It relies instead on naming conventions and a 
+        community philosophy famously summarized by Python's creator, Guido van Rossum, 
+        as "we are all consenting adults here". 
+        
+        -> This means Python assumes developers are responsible enough to 
+        respect visibility indicators rather than forcing the interpreter to 
+        build rigid walls around code.
+
+        -> While Python does not have strict access modifiers like "public", "private" or "protected" 
+        keywords found in some other languages(java, c++), 
+
+
+        -> Hiding Data 
+
+            -> We have public access 
+
+                -> Without any special naming conventions or prefixes 
+                are considered as public and can be accessed from anywhere 
+
+            
+            -> We have private access 
+
+                -> prefixed with a double underscore (__)
+
+                -> cannot be accessed from outside 
+
+            
+            -> We have protected access 
+
+                -> prefixed with a single underscore (_)
+
+                -> cannot be accessed from outside, but can be accessed in sub classes  
+
+
+
+============================================================================
+Class - 27
+==========
+
+    -> Encapsulation Implementation
+
+
+    -> Abstraction
+
+        -> Abstraction in OOP is a principle that involves "hiding" complex "implementation" 
+        details and showing only the essential features of an object to the user.
+
+        -> Hiding implementation: means "hiding the internal workings" of an object 
+        and present a simplified view. 
+
+        -> For example, when using an ATM, 
+        you only  interact with a simple interface (card, PIN, cash dispenser) without needing 
+        to know the complex process of backend banking operations that occur. 
+
+            -> No Abstraction
+
+                -> https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdcKKhNUTJx8C2QfcfH_95uu5Zf79wsgimIBnNN7xTtI-xqlJG-6NqWSuh&s=10
+
+            -> Abstraction
+
+                -> https://backend.paiinternational.in/media/images/KK_ruIfgzx.webp
+
+        
+        -> NOTE: From OOP, Following Abstraction Principal Is Recommended
+
+    -> How To achieve Abstraction In Python 
+
+        -> Using Abstract Classes & Abstract Methods 
+
+        -> An Abstract Class In Python Functions as a "blueprint" for Other Classes,
+        defining a common structure that subclasses must adhere to.
+
+        -> NOTE: Abstract Classes help you enforce Contract Like Behaviors (Bind By Contracts)
+        
+        -> NOTE: Abstract Class cannot be instantiated directly, meaning you 
+        cannot create objects to Abstract Class 
+
+        -> Abstract classes are Implemented in Python Using 
+        "abc" module (Abstract Base Class)
+
+            -> from abc import ABC, abstractmethod 
+
+        -> NOTE: To Achieve abstraction, Create a class that inherits from ABC, 
+        inside this class define one or more abstract methods using @abstractmethod decorator  
+
+            -> NOTE: abstract methods have declarations, but no implementation 
+            they typically contain only pass 
+        
+        -> NOTE: Abstraction in OOP is a principle that involves 
+        "hiding" complex "implementation"
+
+
+
+    -> Polymorphism
+
+        -> Polymorphism in OOP is the ability to take on "many forms"
+
+        -> Polymorphism (from the Greek for "many forms") is the ability of an entity, 
+        such as an object, method to take on different forms or 
+        behave differently depending on the context in which it is used.
+
+            -> Bat: 
+                
+                -> Sports: A wooden or metal club used in baseball or cricket.
+                
+                -> Animal: A nocturnal flying mammal.
+
+        -> Polymorphism is achieved through techniques like 
+        "Method overloading" and "Method overriding"
+
+
+        -> Method Overloading
+
+            -> Method Overloading in OOP is the ability to 
+            "define multiple methods with the same name", but different parameter lists 
+            (number, type, or order of arguments) within a single class
+
+            -> https://media.licdn.com/dms/image/v2/D5612AQFCbTOnfX5Vmg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1705375013206?e=2147483647&v=beta&t=GUFAPU8JiBNDHXXITJd73TFJwb4fgmeE4DPW6UiiY9A
+
+            -> NOTE: Python doesn't support Traditional Method Overloading 
+
+
+        -> Method Overriding 
+
+            -> When a subclass provides a new implementation 
+            of a method that already exists in parent class 
+
+            -> Polymorphism In Real World Application 
+                
+                -> https://images.news18.com/ibnlive/uploads/2018/02/Amazon-India-UPI-Payment-Option.jpg 
