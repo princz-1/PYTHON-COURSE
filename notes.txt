@@ -2628,7 +2628,7 @@ Class - 27
         -> Abstraction in OOP is a principle that involves "hiding" complex "implementation" 
         details and showing only the essential features of an object to the user.
 
-        -> Hiding implementation: means "hiding the internal workings" of an object 
+        -> Hiding implementation : means "hiding the internal workings" of an object 
         and present a simplified view. 
 
         -> For example, when using an ATM, 
